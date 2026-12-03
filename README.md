@@ -18,6 +18,12 @@ The shared arena holds numbered registers, matrix cells, and program bytes.
 Both modes include complex arithmetic, matrices, statistics, SOLVE,
 and numerical integration.
 
+_Note: While I've been careful to replicate all the functionality of the 15C
+in this version, I have not tried to make it indistinguishable. For instance,
+program listings look different, for no better reason than that's how it
+turned out. I am not inclined to make it look exactly same unless there's
+a functionality difference that warrants it._
+
 ## INSTALLATION
 
 ### Limited Edition
