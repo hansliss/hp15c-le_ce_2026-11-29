@@ -39,7 +39,7 @@ static const uint8_t program_codes[][2] = {
     [FACTORIAL] = {42,0},
     [EXCHANGE_IMAGINARY] = {42,30},
     [ASIN] = {43,23}, [ACOS] = {43,24}, [ATAN] = {43,25},
-    [CHS] = {16}, [BACKSPACE] = {35}, [LAST_X] = {43,36}, [EEX] = {26},
+    [CHS] = {16}, [BACKSPACE] = {35}, [CLEAR_X] = {43,35}, [LAST_X] = {43,36}, [EEX] = {26},
     [FC_POINT] = {48}, [FC_RETURN] = {43,32}, [FC_STOP] = {31},
     [FC_PAUSE] = {42,31}, [FC_TEST_ZERO] = {43,20}, [FC_TEST_LE] = {43,10},
     [FC_TEST] = {43,30},
